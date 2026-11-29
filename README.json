@@ -72,11 +72,11 @@
                 "id": 80669528,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:19:15Z",
+                "last_commit": "2026-11-29T06:20:47Z",
                 "open_issues": 215,
                 "owner": "ddev",
                 "repo": "ddev",
-                "stars": 3972,
+                "stars": 3973,
                 "topics": [
                   "backdrop",
                   "craftcms",
@@ -124,7 +124,7 @@
                 "open_issues": 41,
                 "owner": "dabit3",
                 "repo": "polygon-ethereum-nextjs-marketplace",
-                "stars": 1321,
+                "stars": 1320,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:54:12.713Z"
@@ -141,8 +141,8 @@
                 "id": 286462146,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T19:59:31Z",
-                "open_issues": 189,
+                "last_commit": "2026-11-29T12:38:24Z",
+                "open_issues": 193,
                 "owner": "hoprnet",
                 "repo": "hoprnet",
                 "stars": 260,
@@ -652,7 +652,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T13:31:09.015Z",
+    "last_updated": "2026-11-29T13:43:57.483Z",
     "original_repository_info": {
       "archived": false,
       "description": "🍊 Awesome Gitpod | A curated list of awesome Gitpod resources.",
