@@ -72,11 +72,11 @@
                 "id": 80669528,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T22:49:34Z",
-                "open_issues": 208,
+                "last_commit": "2026-12-02T20:38:33Z",
+                "open_issues": 207,
                 "owner": "ddev",
                 "repo": "ddev",
-                "stars": 3976,
+                "stars": 3978,
                 "topics": [
                   "backdrop",
                   "craftcms",
@@ -141,8 +141,8 @@
                 "id": 286462146,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T23:01:28Z",
-                "open_issues": 202,
+                "last_commit": "2026-12-02T15:16:43Z",
+                "open_issues": 200,
                 "owner": "hoprnet",
                 "repo": "hoprnet",
                 "stars": 260,
@@ -652,7 +652,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:04:10.171Z",
+    "last_updated": "2026-12-03T04:14:16.028Z",
     "original_repository_info": {
       "archived": false,
       "description": "🍊 Awesome Gitpod | A curated list of awesome Gitpod resources.",
